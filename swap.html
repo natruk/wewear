@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse & Swap - WeWear</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <a href="index.html" class="logo">WeWear</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="swap.html" class="active">Browse & Swap</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn btn-outline">Log In</button>
+                <button class="btn btn-primary">Sign Up</button>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Browse & Swap</h1>
+                <p>Find your next favorite piece from our community</p>
+            </div>
+        </section>
+
+        <!-- Filters & Items -->
+        <section class="browse-section">
+            <div class="container">
+                <div class="browse-layout">
+                    <!-- Sidebar Filters -->
+                    <aside class="filters-sidebar">
+                        <div class="filter-group">
+                            <h3>Categories</h3>
+                            <ul class="filter-list">
+                                <li><label><input type="checkbox"> Tops</label></li>
+                                <li><label><input type="checkbox"> Dresses</label></li>
+                                <li><label><input type="checkbox"> Pants & Jeans</label></li>
+                                <li><label><input type="checkbox"> Skirts</label></li>
+                                <li><label><input type="checkbox"> Outerwear</label></li>
+                                <li><label><input type="checkbox"> Shoes</label></li>
+                                <li><label><input type="checkbox"> Accessories</label></li>
+                            </ul>
+                        </div>
+                        <div class="filter-group">
+                            <h3>Size</h3>
+                            <ul class="filter-list">
+                                <li><label><input type="checkbox"> XS</label></li>
+                                <li><label><input type="checkbox"> S</label></li>
+                                <li><label><input type="checkbox"> M</label></li>
+                                <li><label><input type="checkbox"> L</label></li>
+                                <li><label><input type="checkbox"> XL</label></li>
+                                <li><label><input type="checkbox"> XXL</label></li>
+                            </ul>
+                        </div>
+                        <div class="filter-group">
+                            <h3>Condition</h3>
+                            <ul class="filter-list">
+                                <li><label><input type="checkbox"> New with Tags</label></li>
+                                <li><label><input type="checkbox"> Like New</label></li>
+                                <li><label><input type="checkbox"> Excellent</label></li>
+                                <li><label><input type="checkbox"> Good</label></li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-primary btn-full">Apply Filters</button>
+                    </aside>
+
+                    <!-- Items Grid -->
+                    <div class="items-container">
+                        <!-- Search Bar -->
+                        <div class="search-bar">
+                            <input type="text" placeholder="Search for items..." class="search-input">
+                            <button class="btn btn-primary">Search</button>
+                        </div>
+
+                        <!-- Results Info -->
+                        <div class="results-info">
+                            <p>Showing <strong>24</strong> items</p>
+                            <select class="sort-select">
+                                <option>Newest First</option>
+                                <option>Most Popular</option>
+                                <option>Size: Small to Large</option>
+                                <option>Size: Large to Small</option>
+                            </select>
+                        </div>
+
+                        <!-- Items Grid -->
+                        <div class="items-grid">
+                            <div class="item-card">
+                                <div class="item-image">
+                                    <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=500&fit=crop" alt="Denim jacket">
+                                    <span class="item-badge">Like New</span>
+                                    <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                                </div>
+                                <div class="item-info">
+                                    <h4>Vintage Denim Jacket</h4>
+                                    <p class="item-size">Size M</p>
+                                    <p class="item-looking">Looking for: Sweaters, Cardigans</p>
+                                    <button class="btn btn-outline btn-small">Request Swap</button>
+                                </div>
+                            </div>
+
+                            <div class="item-card">
+                                <div class="item-image">
+                                    <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=400&h=500&fit=crop" alt="Floral dress">
+                                    <span class="item-badge">Excellent</span>
+                                    <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                                </div>
+                                <div class="item-info">
+                                    <h4>Summer Floral Dress</h4>
+                                    <p class="item-size">Size S</p>
+                                    <p class="item-looking">Looking for: Jeans, Skirts</p>
+                                    <button class="btn btn-outline btn-small">Request Swap</button>
+                                </div>
+                            </div>
+
+                            <div class="item-card">
+                                <div class="item-image">
+                                    <img src="https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=400&h=500&fit=crop" alt="White sneakers">
+                                    <span class="item-badge">Good</span>
+                                    <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                                </div>
+                                <div class="item-info">
+                                    <h4>White Canvas Sneakers</h4>
+                                    <p class="item-size">Size 38</p>
+                                    <p class="item-looking">Looking for: Boots, Sandals</p>
+                                    <button class="btn btn-outline btn-small">Request Swap</button>
+                                </div>
+                            </div>
+
+                            <div class="item-card">
+                                <div class="item-image">
+                                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=500&fit=crop" alt="Beige coat">
+                                    <span class="item-badge">Like New</span>
+                                    <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                                </div>
+                                <div class="item-info">
+                                    <h4>Beige Trench Coat</h4>
+                                    <p class="item-size">Size L</p>
+                                    <p class="item-looking">Looking for: Blazers, Jackets</p>
+                                    <button class="btn btn-outline btn-small">Request Swap</button>
+                                </div>
+                            </div>
+
+                            <div class="item-card">
+                                <div class="item-image">
+                                    <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?w=400&h=500&fit=crop" alt="Striped shirt">
+                                    <span class="item-badge">Excellent</span>
+                                    <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                                </div>
+                                <div class="item-info">
+                                    <h4>Striped Cotton Shirt</h4>
+                                    <p class="item-size">Size M</p>
+                                    <p class="item-looking">Looking for: T-shirts, Polos</p>
+                                    <button class="btn btn-outline btn-small">Request Swap</button>
+                                </div>
+                            </div>
+
+                            <div class="item-card">
+                                <div class="item-image">
+                                    <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?w=400&h=500&fit=crop" alt="Black heels">
+                                    <span class="item-badge">Like New</span>
+                                    <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                                </div>
+                                <div class="item-info">
+                                    <h4>Black Leather Heels</h4>
+                                    <p class="item-size">Size 37</p>
+                                    <p class="item-looking">Looking for: Flats, Loafers</p>
+                                    <button class="btn btn-outline btn-small">Request Swap</button>
+                                </div>
+                            </div>
+
+                            <div class="item-card">
+                                <div class="item-image">
+                                    <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=400&h=500&fit=crop" alt="Leather jacket">
+                                    <span class="item-badge">Good</span>
+                                    <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                                </div>
+                                <div class="item-info">
+                                    <h4>Black Leather Jacket</h4>
+                                    <p class="item-size">Size S</p>
+                                    <p class="item-looking">Looking for: Denim Jackets</p>
+                                    <button class="btn btn-outline btn-small">Request Swap</button>
+                                </div>
+                            </div>
+
+                            <div class="item-card">
+                                <div class="item-image">
+                                    <img src="https://images.unsplash.com/photo-1583496661160-fb5886a0uj48?w=400&h=500&fit=crop" alt="Knit sweater">
+                                    <span class="item-badge">Excellent</span>
+                                    <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                                </div>
+                                <div class="item-info">
+                                    <h4>Cozy Knit Sweater</h4>
+                                    <p class="item-size">Size L</p>
+                                    <p class="item-looking">Looking for: Hoodies, Sweatshirts</p>
+                                    <button class="btn btn-outline btn-small">Request Swap</button>
+                                </div>
+                            </div>
+
+                            <div class="item-card">
+                                <div class="item-image">
+                                    <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=500&fit=crop" alt="Blue jeans">
+                                    <span class="item-badge">Like New</span>
+                                    <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                                </div>
+                                <div class="item-info">
+                                    <h4>High-Waist Blue Jeans</h4>
+                                    <p class="item-size">Size 28</p>
+                                    <p class="item-looking">Looking for: Trousers, Pants</p>
+                                    <button class="btn btn-outline btn-small">Request Swap</button>
+                                </div>
+                            </div>
+
+                            <div class="item-card">
+                                <div class="item-image">
+                                    <img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?w=400&h=500&fit=crop" alt="Silk blouse">
+                                    <span class="item-badge">New with Tags</span>
+                                    <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                                </div>
+                                <div class="item-info">
+                                    <h4>Silk Blouse - Blush</h4>
+                                    <p class="item-size">Size S</p>
+                                    <p class="item-looking">Looking for: Tops, Blouses</p>
+                                    <button class="btn btn-outline btn-small">Request Swap</button>
+                                </div>
+                            </div>
+
+                            <div class="item-card">
+                                <div class="item-image">
+                                    <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400&h=500&fit=crop" alt="Running shoes">
+                                    <span class="item-badge">Good</span>
+                                    <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                                </div>
+                                <div class="item-info">
+                                    <h4>Nike Running Shoes</h4>
+                                    <p class="item-size">Size 40</p>
+                                    <p class="item-looking">Looking for: Casual Sneakers</p>
+                                    <button class="btn btn-outline btn-small">Request Swap</button>
+                                </div>
+                            </div>
+
+                            <div class="item-card">
+                                <div class="item-image">
+                                    <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=500&fit=crop" alt="Leather bag">
+                                    <span class="item-badge">Excellent</span>
+                                    <button class="wishlist-btn" aria-label="Add to wishlist">&#9825;</button>
+                                </div>
+                                <div class="item-info">
+                                    <h4>Brown Leather Tote</h4>
+                                    <p class="item-size">One Size</p>
+                                    <p class="item-looking">Looking for: Crossbody Bags</p>
+                                    <button class="btn btn-outline btn-small">Request Swap</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pagination -->
+                        <div class="pagination">
+                            <button class="pagination-btn" disabled>&laquo; Previous</button>
+                            <div class="pagination-numbers">
+                                <button class="pagination-num active">1</button>
+                                <button class="pagination-num">2</button>
+                                <button class="pagination-num">3</button>
+                                <span>...</span>
+                                <button class="pagination-num">10</button>
+                            </div>
+                            <button class="pagination-btn">Next &raquo;</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- List Your Item CTA -->
+        <section class="list-cta">
+            <div class="container">
+                <div class="list-cta-content">
+                    <h2>Have Clothes to Swap?</h2>
+                    <p>List your items and find new homes for clothes you no longer wear.</p>
+                    <button class="btn btn-white btn-large">List an Item</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">WeWear</a>
+                    <p>Making fashion sustainable, one swap at a time.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="swap.html">Browse Items</a></li>
+                        <li><a href="#">How It Works</a></li>
+                        <li><a href="#">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Shipping Guide</a></li>
+                        <li><a href="#">Safety Tips</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WeWear. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
